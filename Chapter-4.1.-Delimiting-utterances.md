@@ -217,7 +217,7 @@ Transcribers’ comments with scope over the annotated utterance or part of it w
 ###### Example "mi diceva che glielo avevo conCIAto." (TIGR ev4)
 !["conciato"](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/ev4_18_53_630_conciato.png)
 
-N.B. In this example, only the first word of the utterance ("perché") and the transcriber's comments that surround it have been selected in the document text because then a transcript line follows with overlapping talk by a different speaker. The "proper unit" feature has been used to register the entire utterance (see [_Other speakers' turns_](#Other_speakers_turns_198) below).
+N.B. In this example, only the first word of the utterance ("perché") and the transcriber's comments that surround it have been selected in the document text because then a transcript line follows with overlapping talk by a different speaker. The "proper unit" feature has been used to register the entire utterance (see [_Other speakers' turns_](#other-speakers-turns) below).
 
 ### Speaker names
 
