@@ -3,7 +3,7 @@
 
 A semiotic resource can be considered evidential if the following conditions hold:
 1. The resource is not part of the explicitly stated propositional content of p.
-2. The resource restricts the set of possible sources for p by specifying one or more of the conceptual features described in [Chapter 6.2](https://osf.io/8cvzx/wiki/Chapter%206.2.%20Conceptual%20classification%20of%20information%20sources/).
+2. The resource restricts the set of possible sources for p by specifying one or more of the conceptual features described in [Chapter 6.2](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/wiki/Chapter-6.2.-Conceptual-classification-of-information-sources).
 3. Condition 2 holds in virtue of the contribution of the sp in question itself and not of concomitant evidential strategies that are either annotated in a different sp or are textual (argumentation, framing) and therefore not annotated.
 
 Condition (1) can be checked by observing the reformulation of p as an affirmative sentence (see [chapter 5.2.](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/wiki/Chapter-5.2.-Making-p-explicit)). Condition (2) requires a first hypothesis about which conceptual features could be relevant. Condition (3) requires the annotator to think about the general meaning of an evidential resource, beyond the current context. 
@@ -27,7 +27,7 @@ States of affairs in which the speaker says to be participating, or to have part
 
 The interviewee attributes himself an agent role in the event described by p. The hearer, and analyst, can infer that he knows that he studied the three languages because he has directly witnessed his own studying. This inference could be canceled, for example if it turned out that the interviewee studied these languages in such early childhood that he cannot remember, or in cases of amnesia. In that case, the speaker's sources could be indirect: what other people told him ('così mi dicono') or his own reasoning (e.g. 'parlo bene il tedesco, per cui lo devo aver studiato'). The most probable source is direct experience, however, and this implicature can be assumed to hold as long as it is not explicitly blocked by contextual information.
 
-More details about the kind of direct experience can be annotated using the corresponding conceptual features, as explained in [chapter 6.2](https://osf.io/8cvzx/wiki/Chapter%206.2.%20Conceptual%20classification%20of%20information%20sources/).
+More details about the kind of direct experience can be annotated using the corresponding conceptual features, as explained in [chapter 6.2](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/wiki/Chapter-6.2.-Conceptual-classification-of-information-sources).
 
 ## 6.1.3. Verbal resources
 
