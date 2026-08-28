@@ -156,7 +156,7 @@ In contrast, the two instances of *no* in the selected utterances below are not 
 ###### Example “no ormai anche carola l’ha capito” (TIGR ev4)
 !["no ormai anche carola l'ha capito"](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/ev4_00_20_328_no_ormai.png)
 
-N.B. In the first utterance annotated in this example, only the string "no ormai an[che ca]rola" has been selected in the document text because then a transcript line follows with overlapping talk by a different speaker. The "proper unit" feature has been used to register the entire utterance (see [_Other speakers'turns_](#Other_speakers_turns_198) below).
+N.B. In the first utterance annotated in this example, only the string "no ormai an[che ca]rola" has been selected in the document text because then a transcript line follows with overlapping talk by a different speaker. The "proper unit" feature has been used to register the entire utterance (see [_Other speakers'turns_](#other-speakers-turns) below).
 
 ### Adverbial subordinate clauses
 
@@ -225,7 +225,7 @@ Speaker names that precede an utterance will not be included in the annotation.
 
 ### Square brackets 
 
-Square brackets signal the beginning and end of stretches of talk pronouned contemporarily by different speakers (overlap). As few square brackets as possible should be included in the annotation. This means that brackets that immediately precede or follow an utterance should not be included in the annotated character string. For example, in "mi diceva che glielo avevo conCIAto" ([here](#Example_mi_diceva_che_glielo_avevo_conCIAto_TIGR_ev4_182)) the annotated text in the transcript does not contain the closing square bracket after "((laughs))".
+Square brackets signal the beginning and end of stretches of talk pronouned contemporarily by different speakers (overlap). As few square brackets as possible should be included in the annotation. This means that brackets that immediately precede or follow an utterance should not be included in the annotated character string. For example, in "mi diceva che glielo avevo conCIAto" ([here](#example-mi-diceva-che-glielo-avevo_conCIAto-TIGR_ev4)) the annotated text in the transcript does not contain the closing square bracket after "((laughs))".
 
 ### Other speakers’ turns 
 When an utterance has several parts that stretch over more than one line of the transcript, turns by other speakers may appear between the utterance parts, either in overlap or when interlocutors produce short reactions. Given the technical constraints of the annotation program Inception (see chapter 1.4.), in these cases only the first line(s) of the utterance should be selected in the text, until the speaker change or overlap takes place. Use the "proper unit" feature to report the entire utterance. Open the plain text transcripts in a separate editor, copy the text in question and re-compose it in the "proper unit" field. 
