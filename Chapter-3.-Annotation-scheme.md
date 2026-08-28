@@ -88,4 +88,4 @@ _Form_| _v_mod_ | modal verb (_dovere_, _potere_)
 We assume that evidential resources instantiate evidential frames (Miecznikowski 2020, Battaglia & Miecznikowski in press). An evidential frame describes how the speaker has acquired the piece of knowledge p, detailing the type of process, aspectual properties, the possible extension of the experiencer to further people besides the speaker, and the temporal coordinates of the process. Evidential resources can be more or less specific. The annotation scheme therefore allows annotators to choose features at various levels of specificity. 
 
 #### Diagram: Conceptual features of evidential frames (also see the [mindmeister version](https://mm.tt/map/2810235297?t=GqQhfpjHwF))
-![Conceptual features](https://mfr.osf.io/export?url=https://osf.io/download/bmqk6/?direct=%26mode=render&format=2400x2400.jpeg)
+![Conceptual features](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/Conceptual_features.png)
