@@ -37,7 +37,7 @@ A well-known property of this question type is that, while focusing on the const
 
 In Italian, polar questions (yes/no questions) are not syntactically marked. Sometimes they have a recognizable interrogative intonation contour. Besides intonation, context plays a crucial role for their interpretation, especially epistemic access, primacy and responsibility (Stivers, Mondada, Steensig 2011): polar questions are likely to be formulated by speakers who do not have knowledge about the topic at talk and addressed to speakers who possess more knowledge. If, on these grounds, the annotator concludes that the speaker does not assert a piece of information, but is attempting to obtain information by means of a polar question, he/she will NOT annotate the utterance. 
 
-Because of the speaker’s lack of assertive commitment, it is usually inappropriate to respond “non è vero”/”a me invece non sembra” to a polar question. However, differently from constituent questions, polar questions tend to pass the [challengeability test](#challengeability-test) when it comes to requesting evidential specification: it is possible to respond “perché lo pensi” to a polar question. Such a reaction retrospectively displays an interpretation of the utterance as weakly asserting an answer to the question (_yes_ or _no_, depending on how the question is phrased); the interrogative element of the utterances is then interpreted as a request for confirmation (see the next section), rather than as a request for information. The test shows that polar questions and confirmation requests are pragmatically quite similar. Despite this affinity, the annotator should treat polar questions as simple information requests if 
+Because of the speaker’s lack of assertive commitment, it is usually inappropriate to respond “non è vero”/”a me invece non sembra” to a polar question. However, differently from constituent questions, polar questions tend to pass the [challengeability test](#422-challengeability-test) when it comes to requesting evidential specification: it is possible to respond “perché lo pensi” to a polar question. Such a reaction retrospectively displays an interpretation of the utterance as weakly asserting an answer to the question (_yes_ or _no_, depending on how the question is phrased); the interrogative element of the utterances is then interpreted as a request for confirmation (see the next section), rather than as a request for information. The test shows that polar questions and confirmation requests are pragmatically quite similar. Despite this affinity, the annotator should treat polar questions as simple information requests if 
 - contextual factors and intonation suggest that the speaker takes an _un-knowing stance_ (or _K- stance_, as opposed to _K+ stance_);
 - the speaker does not add any linguistic means that are typical for confirmation requests (see the next section); 
 - and co-participants do not give clear signs of interpreting the utterance as a weak assertion.
@@ -45,17 +45,17 @@ Because of the speaker’s lack of assertive commitment, it is usually inappropr
 Polar questions can be found for example in interviews, such as the following, where the interviewer is asking for an information that regards the interviewee personally and immediately obtains an answer:
 
 ###### Example "insegnato" (TIGR ev14)
-![“insegnato”](https://files.osf.io/v1/resources/8cvzx/providers/osfstorage/67dfb6a0c7019075f7f32949?mode=render =500)
+![“insegnato”](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/ev14_07_31_540_insegnato.png)
 
 In the next example from a table conversation, Alessandro asks if a certain dish is spicy (“è piccante?”). He prepared the dish, but does not underline he tried it and, rather, politely attributes the knowledge to assess its taste to his interlocutors. He pronounces the utterance with markedly rising intonation and does not add any linguistic structures that suggest assertive commitment and/or knowing stance. Marcella responds negatively, adding an evidential specification immediately afterwards (“io l’ho assaggiata prima,”), which confirms she possesses the necessary knowledge to answer Alessandro’s question. Her turn is interpretable both as a disconfirmation and as simply a negative answer to an information request. Based on intonational factors and on the particular asymmetry of epistemic access – through tasting – that Alessandro and Marcella jointly enact, “è piccante?” has been considered a polar question and therefore has not be annotated. 
 
 ###### Example “è piccante?” (TIGR ev-4)
-![“è piccante?”](https://files.osf.io/v1/resources/8cvzx/providers/osfstorage/659e9e787446eb083cd8ca16?mode=render =500)
+![“è piccante?”](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/image-12-768x129.png)
 
 In the next example, Carola addresses Marica an utterance (“hai fatto vedere, cosa ho:; (.) dove siamo andate ieri; con; (-) i ↑WAFles;”) that does not have a markedly interrogative intonation contour, but should be interpreted as a polar question for two reasons. On one hand, the agent of the described action is Marica, the addressee, who therefore has more knowledge than Carola with respect to that action. So it is more likely for Carola to ask Marica about what she (Marica) did than to inform Marica about what she (Marica) did. On the other hand, the polar question allows Carola to check if the news she is about to tell is likely to be known to the co-participants or not, and in this way to prepare the news she is about to tell. The utterance "hai fatto vedere, cosa ho:; (.) dove siamo andate ieri; con; (-) i ↑WAFles;" can fulfill this checking function if it is interpreted as a polar question. An assertive interpretation of the turn is not completely incompatible with that checking function, but would display Carola’s conviction that the news is already known and suggest that she does not want to tell it, which hardly fits a context in which she herself takes the initiative to bring up the topic. All in all, the interpretation as a polar question seems more straightforward here and that’s why this utterance has not been annotated as an assertive action. 
 
 ###### Example “hai fatto vedere, cosa ho:; (.) dove siamo andate ieri;” (TIGR ev-4)
-![“hai fatto vedere, cosa ho:; (.) dove siamo andate ieri;”](https://files.osf.io/v1/resources/8cvzx/providers/osfstorage/659e9ee47446eb0839d8ca36?mode=render =650)
+![“hai fatto vedere, cosa ho:; (.) dove siamo andate ieri;”](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/image-10.png)
 
 ### Confirmation requests
 
@@ -66,12 +66,12 @@ The request component of these actions is similar to the request component of qu
 The following interview excerpt shows a confirmation request marked by _no_,which has been annotated as an assertive utterance. _No_ is utterance final, even if in this particular case it is followed by an increment (see chapter 4.1.4., _Increments_). If the interviewer did not add this discourse marker, her utterance could be interpreted as a yes/no question, mainly because of context: mountain rescue is a topic about which the interviewee - being directly involved - can be supposed to have more knowledge than the interviewer and so it would be natural for the interviewer to take a completely unknowing stance. The marker _no_, however, shows that the interviewer has some reasons of her own to believe that the activities of the mountain rescue were halted during the pandemic. So she is requesting Monica to confirm that assumption, rather than asking her interlocutor in a neutral way to decide between _yes_ and _no_. 
  
 ###### Example "soccorso alpino" (TIGR ev8)
-![“soccorso alpino“](https://files.osf.io/v1/resources/8cvzx/providers/osfstorage/67dfaeaef747ac6ee005417b?mode=render =500)
+![“soccorso alpino“](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/ev8_10_14_688_soccorso_alpino.png)
 
 The second example is a conversation that took place at the beginning of a gathering at Marcella’s home. Marica is an old friend of Marcella’s, whereas Carola meets Marcella for the first time. Upon Carola’s request, Marica assures her that she need not help the host (Marcella) and Marica’s partner Alessandro who prepared some dishes, but may sit down at the table; the permission she gives to Carola (“sì”, “sì=sì tranquilla.”) is based on a reasoning about Marcella’s usual behaviour, reported at the beginning of the excerpt. Marica has more knowledge on the topic than Carola, but Marcella has even more because she knows what needs to be done in that moment and she knows her own intentions, so Marica addresses her a request for confirmation (marked). 
 
 ###### Example “vero che noi possiamo stare sedute-“ (TIGR ev-4)
-![“vero che noi possiamo stare sedute-“](https://files.osf.io/v1/resources/8cvzx/providers/osfstorage/659ea8015110f607afa7ada7?mode=render =550)
+![“vero che noi possiamo stare sedute-“](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/Examle-vero-che-noi-possiamo-stare-sedute-768x632.png)
 
 N.B. The content of Marica’s utterance contains the possibility modal *potere* in the first person plural, which here denotes the absence of obstacles to Marica’s and Carola’s planned actions. Marica describes a segment of social reality (what is appropriate for Marica and Carola to do) and asks Marcella to confirm her description. This linguistic format warrants the annotation as an assertive action. The meaning of the possibility verb *potere* makes this utterance semantically and pragmatically similar to a permission request (‘please allow us to sit down’). In the InfinIta annotation procedure, however, whenever modal verbs are compatible with an assertive reading, such a reading will be chosen and the similarity to requests will be considered a pragmatic extension. An interpretation of modal verbs as direct indicators of requests for action or permission will be chosen only if the assertive reading is highly implausible (see the section Action and permission requests below). 
 
@@ -101,7 +101,7 @@ Performative formulas ("dichiaro la seduta chiusa") are not annotated. In contra
 Assessments attribute an evaluative, axiological predicate to some entity. Their truth can be challenged. They are considered to belong to the class of assertive actions and are therefore annotated:
 
 ###### Example “era bellissima.” – “molto bella.” (TIGR ev-4)
-![“era bellissima.” – “molto bella.”](https://files.osf.io/v1/resources/8cvzx/providers/osfstorage/659eb5221ff8790675ab1835?mode=render =550)
+![“era bellissima.” – “molto bella.”](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/image-9-1024x302.png)
 
 Exclamations with evaluative predicates introduced by che (e.g. "che bello", "che schifo") are considered to be challengeable assessments: it is possible to react saying "no, non è bello", "ma no, non fa schifo". These assessments are therefore annotated as belonging to the assertive family in the larger sense.
 
@@ -117,9 +117,9 @@ Affective back-channels such as *ci sta*, *brava* are not annotated when they ex
 
 ### Non-affective minimal responses: back-channels vs. response particles and descriptions of inner states
 
-Minimal answers (_mhm_ etc., see “mh” in the [“era bellissima”](#Example_era_bellissima__molto_bella_TIGR_ev4_104) example) are not annotated because they merely signal the reception of an information p without committing the speaker to have accepted p, let alone to have said p him/herself. They are different from response particles such as *sì*, *certo* and *no* (see section 4.1.4., _Response particles_), which can be considered to stand for assertive actions. 
+Minimal answers (_mhm_ etc., see “mh” in the [“era bellissima”](#example-era-bellissima-molto-bella-TIGR-ev4) example) are not annotated because they merely signal the reception of an information p without committing the speaker to have accepted p, let alone to have said p him/herself. They are different from response particles such as *sì*, *certo* and *no* (see section 4.1.4., _Response particles_), which can be considered to stand for assertive actions. 
 
-The discourse marker _ah_ should not be annotated when it stands alone because it only expresses that the speaker acquired information, whereas it does not, in itself, express an assertive action. For example, in the excerpt “e a PLACE6, dove sta=dove dove abiti?” ([here](#Example_e_a_PLACE6_dove_stadove_dove_abiti_TIGR_ev4_32)), there are two instances of _ah_ and neither should be annotated. 
+The discourse marker _ah_ should not be annotated when it stands alone because it only expresses that the speaker acquired information, whereas it does not, in itself, express an assertive action. For example, in the excerpt “e a PLACE6, dove sta=dove dove abiti?” ([here](#example-e-a-PLACE6-dove-stadove-dove-abiti-TIGR-ev4)), there are two instances of _ah_ and neither should be annotated. 
 
 _Ho capito_ should be annotated as a description of an inner state.
 
