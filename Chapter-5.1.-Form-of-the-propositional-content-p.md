@@ -169,6 +169,7 @@ In the following example, "immagino" is used as an evidential construction with 
 
 ###### Example “eh ma im- (-) im[magino;]” (TIGR ev-4)
 ![“eh ma im- (-) immagino;”](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/Esempio_eh-ma-immagino-768x92.png)
+
 Annotation: <action.action-status=”utterance”/> <action.p=”mi fa ancora male”/> <action.p-form=”zeroanaph”/>
 
 _Immaginare_ generally requires an object. In the highlighted utterance, the object has no surface realization, but can be inferred based on the verb's valence. Semantically, it refers back to an antecedent proposition ("mi fa ancora male") uttered by the interlocutor in the preceding turn. 
@@ -188,7 +189,6 @@ Italian terminology: _profrasi_ (Bernini 2010), _segnali discorsivi di accordo/d
 ###### Example “sì;” (TIGR, ev-5)
 ![“sì;”](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/Esempio_si.png)
 Annotation: <action.action-status=”utterance”/> <action.p=”le scatole con tutte le mie cose vecchie le mie agende sono giù”/> <azione.p-form=”resppart”/>
-
 
 ###### Example “esatto.” (TIGR ev-4)
 ![”tua mamma ha ceduto”](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/Esempio_esatto-768x76.png)
