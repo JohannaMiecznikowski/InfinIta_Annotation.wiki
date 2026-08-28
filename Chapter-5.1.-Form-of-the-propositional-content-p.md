@@ -38,17 +38,17 @@ Annotation: <action.action-status=”utterance”/> <action.p=”ci son le telec
 
 Spoken utterances often lack a verb (for spoken Italian see Cresti 1998: _enunciati nominali_; Giordano & Voghera 2009, Sammarco 2021: _frasi senza verbo_; Cresti & Moneglia 2005: _verbless utterance_). Then usually a predicative relation can be inferred easily, for example because a relevant semantic relation was used in the immediately preceding co-text and can be re-used in the current utterance.
 
-Consider this example (cf. also [chapter 4.1.](https://osf.io/8cvzx/wiki/Chapter%204.1.%20Delimiting%20utterances/?edit&view&menu#41_Delimiting_utterances_2):
+Consider this example (cf. also [chapter 4.1.](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/wiki/Chapter-4.1.-Delimiting-utterances):
 
 ###### Example “comparatistica, (-) uno,” (TIGR ev4) 
-![“comparatistica, (-) uno,”](https://files.osf.io/v1/resources/8cvzx/providers/osfstorage/659e7076a9b9d406d5261e70?mode=render =500)
+![“comparatistica, (-) uno,”](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/brat-comparatistica-uno.png)
 
 The utterance "dopodiché- comparatistica, (-) uno," does not contain any verb. Since however "comparatistica uno" continues a list of subjects that was opened by "abbiamo avuto lezione di", a similar predicate can be considered relevant for the current utterance.
 
 Verb ellipsis is common also in answers to questions:
 
 ###### Example “molto larghe,” (TIGR ev-5)
-![“molto larghe,”](https://files.osf.io/v1/resources/8cvzx/providers/osfstorage/659f8ebec585fd049a9ce0bb?mode=render =360)
+![“molto larghe,”](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/Esempio_molto-larghe.png)
 Annotation: <action.action-status=”utterance”/><action.p=”molto larghe”/> <action.p-form=”verblessclause”/>
 
 Valeria's question "ti vanno larghe" (referring to her son's shoes) contains a construction with a finite verb: "ti vanno". The highlighted answer by Luca, on the other hand, contains only adjective clauses. They however fit the syntactic pattern established by the question, making it superfluous for Luca to explicitly utter a verb.
