@@ -32,13 +32,14 @@ Here's a further utterance, which contains the finite verb "son":
 
 ###### Example “ci son le telecamere,” (TIGR ev-4)
 ![“ci son le telecamere,”](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/Esempio_ci-son-le-telecamere-768x98.png)
+
 Annotation: <action.action-status=”utterance”/> <action.p=”ci son le telecamere”/> <action.p-form=”verbclause”/>
 
 ### Verbless clause
 
 Spoken utterances often lack a verb (for spoken Italian see Cresti 1998: _enunciati nominali_; Giordano & Voghera 2009, Sammarco 2021: _frasi senza verbo_; Cresti & Moneglia 2005: _verbless utterance_). Then usually a predicative relation can be inferred easily, for example because a relevant semantic relation was used in the immediately preceding co-text and can be re-used in the current utterance.
 
-Consider this example (cf. also [chapter 4.1.](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/wiki/Chapter-4.1.-Delimiting-utterances):
+Consider this example (cf. also [chapter 4.1.](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/wiki/Chapter-4.1.-Delimiting-utterances)):
 
 ###### Example “comparatistica, (-) uno,” (TIGR ev4) 
 ![“comparatistica, (-) uno,”](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/brat-comparatistica-uno.png)
@@ -49,6 +50,7 @@ Verb ellipsis is common also in answers to questions:
 
 ###### Example “molto larghe,” (TIGR ev-5)
 ![“molto larghe,”](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/Esempio_molto-larghe.png)
+
 Annotation: <action.action-status=”utterance”/><action.p=”molto larghe”/> <action.p-form=”verblessclause”/>
 
 Valeria's question "ti vanno larghe" (referring to her son's shoes) contains a construction with a finite verb: "ti vanno". The highlighted answer by Luca, on the other hand, contains only adjective clauses. They however fit the syntactic pattern established by the question, making it superfluous for Luca to explicitly utter a verb.
@@ -57,14 +59,14 @@ Valeria's question "ti vanno larghe" (referring to her son's shoes) contains a c
 
 Some examples of this category can be found in the preceding chapters of this annotation guide:
 
-- [example “vero che noi possiamo stare sedute-“ (TIGR ev4)](https://osf.io/8cvzx/wiki/Chapter%204.2.%20Categorizing%20utterances/#Example_vero_che_noi_possiamo_stare_sedute_TIGR_ev4_74): "[che noi possiamo stare sedute]complclause"
-- [example "ma mi sembra che te:, quello l'hai imparato bene;” (TIGR ev17c)"](https://osf.io/8cvzx/wiki/Chapter%204.3.%20Utterance%20components/#Example_ma_mi_sembra_che_te_quello_lhai_imparato_bene_TIGR_ev17c_99): "[che te quello l'hai imparato bene]complclause"
-- [esempio "Metterlo in tasca" (TIGR ev5)](https://osf.io/8cvzx/wiki/Chapter%204.3.%20Utterance%20components/#Example_Metterlo_in_tasca_TIGR_ev5_74): "[che posso metterlo in tasca]complclause"
-- [example “dopo lei ho visto che la utilizzava tanTISsimo; no?” (TIGR ev4)](https://osf.io/8cvzx/wiki/Chapter%204.3.%20Utterance%20components/#Example_dopo_lei_ho_visto_che_la_utilizzava_tanTISsimo_no_TIGR_ev4_85): "[che la utilizzava tanTISsimo]complclause"
-- [example “si vede che vi comportate ↑bene;” (TIGR ev4)](https://osf.io/8cvzx/wiki/Chapter%204.3.%20Utterance%20components/#Example_si_vede_che_vi_comportate_bene_TIGR_ev4_106): "[che vi comportate bene]complclause"
-- [example “↑ma è vero che ci somigli un po’.” (TIGR ev4)](https://osf.io/8cvzx/wiki/Chapter%204.3.%20Utterance%20components/#Example_ma__vero_che_ci_somigli_un_po_TIGR_ev4_122): "[che ci somigli un po']complclause"
+- [example “vero che noi possiamo stare sedute-“ (TIGR ev4)](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/Examle-vero-che-noi-possiamo-stare-sedute-768x632.png): "[che noi possiamo stare sedute]complclause"
+- [example "ma mi sembra che te:, quello l'hai imparato bene;” (TIGR ev17c)"](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/ev17c_00_19_58_081_imparato_bene.png): "[che te quello l'hai imparato bene]complclause"
+- [esempio "Metterlo in tasca" (TIGR ev5)](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/ev5_04_05_075_metterlo_in_tasca.png): "[che posso metterlo in tasca]complclause"
+- [example “dopo lei ho visto che la utilizzava tanTISsimo; no?” (TIGR ev4)](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/image-la-utilizzava-tantissimo.png): "[che la utilizzava tanTISsimo]complclause"
+- [example “si vede che vi comportate ↑bene;” (TIGR ev4)](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/image-3-vi-comportate-bene.png): "[che vi comportate bene]complclause"
+- [example “↑ma è vero che ci somigli un po’.” (TIGR ev4)](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/image-ci-somigli-un-po.png): "[che ci somigli un po']complclause"
 
-N.B. On the pragmatic level, some of the listed complement clauses are annotated as utterance components, i.e. actions that are distinct from the assertion of the entire embedding utterance. More often, they constitute the propositional content of one single utterance, while the embedding predicate will be simply annotated as an evidential resource or will be ignored (see chapter [4.3.](https://osf.io/8cvzx/wiki/Chapter%204.3.%20Utterance%20components/#43_Utterance_components_2)). 
+N.B. On the pragmatic level, some of the listed complement clauses are annotated as utterance components, i.e. actions that are distinct from the assertion of the entire embedding utterance. More often, they constitute the propositional content of one single utterance, while the embedding predicate will be simply annotated as an evidential resource or will be ignored (see [chapter 4.3.](https://osf.io/8cvzx/wiki/Chapter%204.3.%20Utterance%20components/#43_Utterance_components_2)). 
 
 ### Infinitive clause
 
