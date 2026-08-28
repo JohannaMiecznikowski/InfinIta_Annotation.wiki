@@ -7,7 +7,7 @@ A semiotic resource can be considered evidential if the following conditions hol
 2. The resource restricts the set of possible sources for p by specifying one or more of the conceptual features described in [Chapter 6.2](https://osf.io/8cvzx/wiki/Chapter%206.2.%20Conceptual%20classification%20of%20information%20sources/).
 3. Condition 2 holds in virtue of the contribution of the sp in question itself and not of concomitant evidential strategies that are either annotated in a different sp or are textual (argumentation, framing) and therefore not annotated.
 
-Condition (1) can be checked by observing the reformulation of p as an affirmative sentence (see [chapter 5.2.](https://osf.io/8cvzx/wiki/Chapter%205.2.%20Making%20p%20explicit/)). Condition (2) requires a first hypothesis about which conceptual features could be relevant. Condition (3) requires the annotator to think about the general meaning of an evidential resource, beyond the current context. 
+Condition (1) can be checked by observing the reformulation of p as an affirmative sentence (see [chapter 5.2.](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/wiki/Chapter-5.2.-Making-p-explicit)). Condition (2) requires a first hypothesis about which conceptual features could be relevant. Condition (3) requires the annotator to think about the general meaning of an evidential resource, beyond the current context. 
 
 ## 6.1.2. Implicit evidential content
 
@@ -24,7 +24,7 @@ The semantic property of non-factuality that characterizes the proposition p tri
 States of affairs in which the speaker says to be participating, or to have participated, tend to trigger the inference that the speaker has experienced the state of affairs directly. Consider this example:
 
 ###### Example "ho studiato:in particolare::- il teDESco, (-) il francese, l'inglese," (TIGR ev-10)
-!["tedesco francese inglese"](https://mfr.osf.io/export?url=https://osf.io/download/bavy4/?direct=%26mode=render&format=2400x2400.jpeg =600)
+!["tedesco francese inglese"](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/ev10_00_00_51_627_studiato_tedesco_francese.png)
 
 The interviewee attributes himself an agent role in the event described by p. The hearer, and analyst, can infer that he knows that he studied the three languages because he has directly witnessed his own studying. This inference could be canceled, for example if it turned out that the interviewee studied these languages in such early childhood that he cannot remember, or in cases of amnesia. In that case, the speaker's sources could be indirect: what other people told him ('così mi dicono') or his own reasoning (e.g. 'parlo bene il tedesco, per cui lo devo aver studiato'). The most probable source is direct experience, however, and this implicature can be assumed to hold as long as it is not explicitly blocked by contextual information.
 
@@ -33,7 +33,7 @@ More details about the kind of direct experience can be annotated using the corr
 ## 6.1.3. Verbal resources
 
 ### 6.1.3.1. Distiguishing epistemic modality and evidentiality
-Condition (2) stated in [6.1.1. Introduction](https://osf.io/8cvzx/wiki/Chapter%206.1.%20Identification%20and%20formal%20classification%20of%20evidential%20resources/#611_Introduction_2) is difficult to assess in the case of verbal resources because it implies distinguishing two types of operators that both satisfy the first condition (not being part of the propositional content p) and both have epistemic functions: 
+Condition (2) stated in [6.1.1. Introduction](#611-introduction) is difficult to assess in the case of verbal resources because it implies distinguishing two types of operators that both satisfy the first condition (not being part of the propositional content p) and both have epistemic functions: 
 - epistemic modal operators (express the speaker's certainty/conviction about p and are not annotated);
 - evidential operators (express the speaker's source for p, must be annotated).
 
