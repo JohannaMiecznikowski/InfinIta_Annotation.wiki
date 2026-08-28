@@ -1,5 +1,3 @@
-@[toc]
-
 # 2.1. The TIGR corpus
 
 This annotation task is carried out on a sample of the TIGR crpus of spoken Italian, using video recordings and playscript style transcripts in txt format. Corpus descriptions can be found here:
