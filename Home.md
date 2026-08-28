@@ -1,3 +1,1 @@
-#Table of Content
-
-[Chapter 1. Introduction](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/wiki/Chapter-1.-Introduction)
+This guide has been used to annotate evidential resources in a sample of the TIGR corpus of spoken Italian.
