@@ -25,13 +25,13 @@ We annotate the form of p as a verbal clause when the structure is a main clause
 
 - [example "su dieci patate, una l’ha pelata lei." (TIGR ev4)](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/brat-dieci-patate.png): "[...] una l'[ha pelata]fv lei"
 - [example "oggi facciamo le signore." (TIGR ev4)](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/brat-facciamo-le-signore.png): "oggi [facciamo]fv le signore"
-- [example "lampadario" (TIGR ev6b)](https://osf.io/8cvzx/wiki/Chapter%204.3.%20Utterance%20components/#Example_lampadario_ev6b_33): "[è]fv  bello che sia un coso gigante"
-- [example "mi diceva che glielo avevo conCIAto.” (TIGR ev4)](https://osf.io/8cvzx/wiki/Chapter%204.3.%20Utterance%20components/#Example_mi_diceva_che_glielo_avevo_conCIAto_TIGR_ev4_40): "mi [diceva]vf [...]"
+- [example "lampadario" (TIGR ev6b)](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/ev6b_29_2_977_lampadario.png): "[è]fv  bello che sia un coso gigante"
+- [example "mi diceva che glielo avevo conCIAto.” (TIGR ev4)](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/image-8-conciato.png): "mi [diceva]vf [...]"
 
 Here's a further utterance, which contains the finite verb "son":
 
 ###### Example “ci son le telecamere,” (TIGR ev-4)
-![“ci son le telecamere,”](https://files.osf.io/v1/resources/8cvzx/providers/osfstorage/659f88351cba3e0475018264?mode=render =600)
+![“ci son le telecamere,”](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/Esempio_ci-son-le-telecamere-768x98.png)
 Annotation: <action.action-status=”utterance”/> <action.p=”ci son le telecamere”/> <action.p-form=”verbclause”/>
 
 ### Verbless clause
