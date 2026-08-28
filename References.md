@@ -1,6 +1,3 @@
-# References
-<br>
-
 ##### Andorno, C. M. (2016). Quando affermare non è confermare. Per uno studio di sì a confronto con esatto, infatti, già (e okay). *Testi e linguaggi* 10, pp. 91-120
 
 ##### Battaglia, Elena (2025). *Evidenzialità e interazione in italiano*. PhD thesis, Università della Svizzera italiana.
