@@ -146,15 +146,15 @@ Italian has several response particles (*sì*, _no_, *certo*, *infatti*, *esatto
 This is the case of the annotated instances of *sì* and *no* in the following two examples. They either have a falling intonation contour ( ; or . ) or gain prosodical salience by vowel stretching ( : ). As to their pragmatic function and sequential properties, they can be paraphrased by 'è vero' or 'non è vero' and could be challenged by asking about truth and sources ('ma non è vero', 'come lo sai?'). 
 
 ###### Example “no; adesso è scaduto;” (TIGR ev4) 
-![“no; adesso è scaduto;”](https://files.osf.io/v1/resources/8cvzx/providers/osfstorage/659e78d25110f6067aa7ab39?mode=render =500)
+![“no; adesso è scaduto;”](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/brat-autobus-no.png)
 
 ###### Example “gruppo di studio” (TIGR ev4) 
-![“gruppo di studio”](https://files.osf.io/v1/resources/8cvzx/providers/osfstorage/659e7931ab8861067fa67290?mode=render =500)
+![“gruppo di studio”](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/brat-gruppo-di-studio.png)
 
 In contrast, the two instances of *no* in the selected utterances below are not followed by a prosodic boundary and should be considered utterance initial discourse markers. They mark mild disaffiliation within a playful discussion among friends:
 
 ###### Example “no ormai anche carola l’ha capito” (TIGR ev4)
-!["no ormai anche carola l'ha capito"](https://files.osf.io/v1/resources/8cvzx/providers/osfstorage/67de8f5a0d3ee393b3f32a96?mode=render =500)
+!["no ormai anche carola l'ha capito"](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/ev4_00_20_328_no_ormai.png)
 
 N.B. In the first utterance annotated in this example, only the string "no ormai an[che ca]rola" has been selected in the document text because then a transcript line follows with overlapping talk by a different speaker. The "proper unit" feature has been used to register the entire utterance (see [_Other speakers'turns_](#Other_speakers_turns_198) below).
 
@@ -171,7 +171,7 @@ Several factors may suggest their separation from the main clause:
 Consider this interview excerpt:
 
 ###### Example "aumentano i casi" (TIGR ev16, 00:28:41.480)
-!["aumentano i casi"](https://files.osf.io/v1/resources/8cvzx/providers/osfstorage/67ea46ad2c576f02e304ed37?mode=render =500)
+!["aumentano i casi"](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/ev16_00_28_41.480_aumentano_i_casi.png)
 
 The excerpt shows an adverbial clause introduced by "perché", which has been annotated as an assertive utterance. It has much prosodic autonomy and justifies a preceding statement of ignorance ("non so [...] cosa prevedere"), which, as such, has not been annotated as an assertive utterance.
 
@@ -187,7 +187,7 @@ Like adverbial clauses, relative clauses with finite verbs often function as aut
 In the following example, a relative clause introduced by "dove" has been annotated as a separate utterance in virtue of the fact that it is non-restrictive, is preceded by an - albeit minor - prosodic boundary and is marked as additional information by "anche":
 
 ###### Example "dottorato di ricerca" (TIGR ev16, 00:00:52.942)
-!["dottorato di ricerca"](https://files.osf.io/v1/resources/8cvzx/providers/osfstorage/67ea40f1fb80feefe96de503?mode=render =600)
+!["dottorato di ricerca"](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/ev16_00_52_942_dottorato_di_ricerca.png)
 
 Note that, despite final falling intonation, the prepositional clause "in progettazione architettonica" has been considered an increment and annotated as part of the utterance.
 
@@ -215,7 +215,7 @@ Exclude:
 Transcribers’ comments with scope over the annotated utterance or part of it will be included in the annotation only if they precede it immediately or are placed within the utterance itself. This example illustrates the first case:
 
 ###### Example "mi diceva che glielo avevo conCIAto." (TIGR ev4)
-!["conciato"](https://files.osf.io/v1/resources/8cvzx/providers/osfstorage/67dec606c611a00002522b76?mode=render =600)
+!["conciato"](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/ev4_18_53_630_conciato.png)
 
 N.B. In this example, only the first word of the utterance ("perché") and the transcriber's comments that surround it have been selected in the document text because then a transcript line follows with overlapping talk by a different speaker. The "proper unit" feature has been used to register the entire utterance (see [_Other speakers' turns_](#Other_speakers_turns_198) below).
 
@@ -236,5 +236,5 @@ The result of this procedure is illustrated by the examples "no ormai anche caro
 If timecode occurs within the utterance, it should be included in the selection. The "proper unit" feature should be used to register the utterance without timecode stamps. The "((TC))" mark need not be eliminated.
 
 ###### Example "fare il meglio" (TIGR ev8)
-!["fare il meglio"](https://mfr.osf.io/export?url=https://osf.io/download/bcjrq/?direct=%26mode=render&format=2400x2400.jpeg =600)
+!["fare il meglio"](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/ev8_16_2_244_fare_il_meglio.png)
 
