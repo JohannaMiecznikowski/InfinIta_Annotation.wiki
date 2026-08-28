@@ -2,7 +2,7 @@
 
 ## 3.1. Conceptual architecture
 #### Diagram: Conceptual architecture of the annotation scheme
-![](https://files.osf.io/v1/resources/8cvzx/providers/osfstorage/65b682a699d0100975626c6d?mode=render =600)
+![](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/65b682a699d0100975626c6d?mode=render =600)
 ## 3.2. Scheme components
 The conceptual architecture summarized in the [diagram](https://osf.io/8cvzx/wiki/Chapter%203.%20Annotation%20scheme/#Diagram_Conceptual_architecture_of_the_annotation_scheme_5) above is implemented in Inception using the following components:
 - one single annotation layer ("action");
