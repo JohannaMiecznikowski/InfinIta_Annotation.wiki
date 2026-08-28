@@ -1,4 +1,3 @@
-@[toc]
 # 6.1. Identification and formal classification of evidential resources
 ## 6.1.1. Introduction
 
