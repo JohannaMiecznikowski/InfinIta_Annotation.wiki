@@ -225,12 +225,12 @@ Speaker names that precede an utterance will not be included in the annotation.
 
 ### Square brackets 
 
-Square brackets signal the beginning and end of stretches of talk pronouned contemporarily by different speakers (overlap). As few square brackets as possible should be included in the annotation. This means that brackets that immediately precede or follow an utterance should not be included in the annotated character string. For example, in "mi diceva che glielo avevo conCIAto" ([here](#example-mi-diceva-che-glielo-avevo_conCIAto-TIGR_ev4)) the annotated text in the transcript does not contain the closing square bracket after "((laughs))".
+Square brackets signal the beginning and end of stretches of talk pronouned contemporarily by different speakers (overlap). As few square brackets as possible should be included in the annotation. This means that brackets that immediately precede or follow an utterance should not be included in the annotated character string. For example, in "mi diceva che glielo avevo conCIAto" ([here](#example-mi-diceva-che-glielo-avevo-conCIAto-TIGR-ev4)) the annotated text in the transcript does not contain the closing square bracket after "((laughs))".
 
 ### Other speakers’ turns 
 When an utterance has several parts that stretch over more than one line of the transcript, turns by other speakers may appear between the utterance parts, either in overlap or when interlocutors produce short reactions. Given the technical constraints of the annotation program Inception (see chapter 1.4.), in these cases only the first line(s) of the utterance should be selected in the text, until the speaker change or overlap takes place. Use the "proper unit" feature to report the entire utterance. Open the plain text transcripts in a separate editor, copy the text in question and re-compose it in the "proper unit" field. 
 
-The result of this procedure is illustrated by the examples "no ormai anche carola l'ha capito"  ([here](#Example_no_ormai_anche_carola_lha_capito_TIGR_ev4_157)) and "mi diceva che glielo avevo conCIAto" ([here](#Example_mi_diceva_che_glielo_avevo_conCIAto_TIGR_ev4_185)). The screenshots show the "proper unit" feature as it appears when hovering over the annotated unit with the mouse.
+The result of this procedure is illustrated by the examples "no ormai anche carola l'ha capito"  ([here](#example-no-ormai-anche-carola-lha-capito-TIGR-ev4)) and "mi diceva che glielo avevo conCIAto" ([here](##example-mi-diceva-che-glielo-avevo-conCIAto-TIGR-ev4)). The screenshots show the "proper unit" feature as it appears when hovering over the annotated unit with the mouse.
 
 ### Timecode
 If timecode occurs within the utterance, it should be included in the selection. The "proper unit" feature should be used to register the utterance without timecode stamps. The "((TC))" mark need not be eliminated.
