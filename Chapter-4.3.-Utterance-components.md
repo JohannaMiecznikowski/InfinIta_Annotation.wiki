@@ -71,7 +71,7 @@ The entire utterance is annotated as follows:
 Consider the following excerpt of a discussion between a mother (Valeria) and her son (Luca) about where to put the recording device. 
 
 ###### Example “Metterlo in tasca” (TIGR ev-5)
-![“Metterlo in tasca”](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/ev5_04_05)075_metterlo_in_tasca.png)
+![“Metterlo in tasca”](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/ev5_04_05_075_metterlo_in_tasca.png)
 
 Luca’s mother tries to pin the recording device to her son's belt, whereas Luca himself finds that uncomfortable and tries to convince her to put it into his pocket. He argues that one of the researchers told him that was possible. Luca twice reports the researcher’s discourse, using the construction “ha detto”, which is part of both utterances’ propositional, directly challengeable content. He anticipates the discourse by means of a cataphoric pronoun (“l’”) and then makes it explicit by means of a complement clause (“che posso metterlo in tasca”). 
 
