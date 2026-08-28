@@ -6,7 +6,7 @@ A semiotic resource can be considered evidential if the following conditions hol
 2. The resource restricts the set of possible sources for p by specifying one or more of the conceptual features described in [Chapter 6.2](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/wiki/Chapter-6.2.-Conceptual-classification-of-information-sources).
 3. Condition 2 holds in virtue of the contribution of the sp in question itself and not of concomitant evidential strategies that are either annotated in a different sp or are textual (argumentation, framing) and therefore not annotated.
 
-Condition (1) can be checked by observing the reformulation of p as an affirmative sentence (see [chapter 5.2.](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/wiki/Chapter-5.2.-Making-p-explicit)). Condition (2) requires a first hypothesis about which conceptual features could be relevant. Condition (3) requires the annotator to think about the general meaning of an evidential resource, beyond the current context. 
+Condition (1) can be checked by observing the reformulation of p as an affirmative sentence (see [Chapter 5.2.](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/wiki/Chapter-5.2.-Making-p-explicit)). Condition (2) requires a first hypothesis about which conceptual features could be relevant. Condition (3) requires the annotator to think about the general meaning of an evidential resource, beyond the current context. 
 
 ## 6.1.2. Implicit evidential content
 
