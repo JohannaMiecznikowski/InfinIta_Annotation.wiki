@@ -119,7 +119,7 @@ Affective back-channels such as *ci sta*, *brava* are not annotated when they ex
 
 Minimal answers (_mhm_ etc., see “mh” in the [“era bellissima”](#example-era-bellissima--molto-bella-TIGR-ev4) example) are not annotated because they merely signal the reception of an information p without committing the speaker to have accepted p, let alone to have said p him/herself. They are different from response particles such as *sì*, *certo* and *no* (see section 4.1.4., _Response particles_), which can be considered to stand for assertive actions. 
 
-The discourse marker _ah_ should not be annotated when it stands alone because it only expresses that the speaker acquired information, whereas it does not, in itself, express an assertive action. For example, in the excerpt “e a PLACE6, dove sta=dove dove abiti?” ([here](#example-e-a-PLACE6-dove-stadove-dove-abiti-TIGR-ev4)), there are two instances of _ah_ and neither should be annotated. 
+The discourse marker _ah_ should not be annotated when it stands alone because it only expresses that the speaker acquired information, whereas it does not, in itself, express an assertive action. For example, in the excerpt “e a PLACE6, dove sta=dove dove abiti?” ([here](#example-e-a-PLACE6-dove-sta=dove-dove-abiti-TIGR-ev4)), there are two instances of _ah_ and neither should be annotated. 
 
 _Ho capito_ should be annotated as a description of an inner state.
 
