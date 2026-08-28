@@ -39,7 +39,7 @@ Condition (2) stated in [6.1.1. Introduction](#611-introduction) is difficult to
 
 Epistemic modal operators can trigger evidential implicatures and evidential operators can have epistemic modal "overtones". The distinction is therefore problematic, as shown also by the abundant literature on the subject. 
 
-In the InfinIta annotation, we consider extra-propositional epistemic operators as purely epistemic-modal when they are _unspecified_ at all levels 1 of the [conceptual feature hierarchy](https://osf.io/8cvzx/wiki/Chapter%203.%20Annotation%20scheme/#Diagram_Conceptual_features_of_evidential_frames_91), i.e. do not clarifiy the basic structure of the evidential frame (process or resulting state), do not clarify any experiential details, do not give any information about the extension of the experiencer and do not clarify any temporal details about when p was acquired. 
+In the InfinIta annotation, we consider extra-propositional epistemic operators as purely epistemic-modal when they are _unspecified_ at all levels 1 of the [conceptual feature hierarchy](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/Conceptual_features.png), i.e. do not clarifiy the basic structure of the evidential frame (process or resulting state), do not clarify any experiential details, do not give any information about the extension of the experiencer and do not clarify any temporal details about when p was acquired. 
 
 We suppose that some adverbs and discoure markers should be considered purely epistemic modal according to this criterion, e.g. _forse_, _magari_, _boh_, _ovviamente_.
 
