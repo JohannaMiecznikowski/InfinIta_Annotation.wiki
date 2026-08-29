@@ -1,7 +1,7 @@
 # 6.1. Identification and formal classification of evidential resources
 ## 6.1.1. Introduction
 
-A semiotic resource can be considered evidential if the following conditions hold:
+A semiotic resource (annotated as a source package = sp, cfr. [Section 3.5.](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/wiki/Chapter-3.-Annotation-scheme#35-features-to-describe-the-form-of-evidential-resources)) can be considered evidential if the following conditions hold:
 1. The resource is not part of the explicitly stated propositional content of p.
 2. The resource restricts the set of possible sources for p by specifying one or more of the conceptual features described in [Chapter 6.2](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/wiki/Chapter-6.2.-Conceptual-classification-of-information-sources).
 3. Condition 2 holds in virtue of the contribution of the sp in question itself and not of concomitant evidential strategies that are either annotated in a different sp or are textual (argumentation, framing) and therefore not annotated.
