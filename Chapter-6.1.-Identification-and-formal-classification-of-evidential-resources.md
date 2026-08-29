@@ -31,7 +31,7 @@ More details about the kind of direct experience can be annotated using the corr
 
 ## 6.1.3. Verbal resources
 
-### 6.1.3.1. Distiguishing epistemic modality and evidentiality
+### 6.1.3.1. Distinguishing epistemic modality and evidentiality
 Condition (2) stated in [6.1.1. Introduction](#611-introduction) is difficult to assess in the case of verbal resources because it implies distinguishing two types of operators that both satisfy the first condition (not being part of the propositional content p) and both have epistemic functions: 
 - epistemic modal operators (express the speaker's certainty/conviction about p and are not annotated);
 - evidential operators (express the speaker's source for p, must be annotated).
