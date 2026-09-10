@@ -9,4 +9,4 @@ This annotation task is carried out on a sample of the TIGR crpus of spoken Ital
 
 # 2.2. Sampling
 
-5 Minutes of each of the 23 TIGR events.
+The sample to be annotated was obtained by selecting 5 minutes of each of the 23 TIGR events, selecting 
