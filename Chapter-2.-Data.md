@@ -10,6 +10,24 @@ This annotation task is carried out on a sample of the TIGR corpus of spoken Ita
 # 2.2. Sampling
 
 The sample to be annotated was obtained by selecting 5 minutes of each of the 23 TIGR events. 
-Event nb ¦ Genre ¦ Minutes
------------------------------
-ev1 ¦ Food preparation ¦ 1-5
+
+| Event nb | Genre | Minutes 
+| ---------|-------|---------
+| ev1 | Food preparation | 1-5 
+| ev2 |
+| ev2 |
+| ev2 |
+| ev2 |
+| ev2 |
+| ev2 |
+| ev2 |
+| ev2 |
+| ev2 |
+| ev2 |
+| ev2 |
+| ev2 |
+| ev2 |
+| ev2 |
+| ev2 |
+| ev2 |
+| ev2 |
