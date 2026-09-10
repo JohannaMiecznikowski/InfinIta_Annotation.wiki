@@ -9,25 +9,30 @@ This annotation task is carried out on a sample of the TIGR corpus of spoken Ita
 
 # 2.2. Sampling
 
-The sample to be annotated was obtained by selecting 5 minutes of each of the 23 TIGR events. 
+The sample to be annotated was obtained by selecting 5 minutes of each of the 23 TIGR events. Considering recordings as composed of 5 minute slices + a final residual time slice of variable length, time slices were chosen by a partly random procedure looping through the events in the order of recording and time slices in incremental order (minutes 1-5, 6-10, 15-20 etc.). When the considered event was too short to increment the time slice position further, the procedure restarted at the beginning slice 1-5. This procedure was simple to implement and resulted in a certain degree of variation as to the phase of interaction that was considered. 
 
 | Event nb | Genre | Minutes 
 | ---------|-------|---------
 | ev1 | Food preparation | 1-5 
-| ev2 |
-| ev2 |
-| ev2 |
-| ev2 |
-| ev2 |
-| ev2 |
-| ev2 |
-| ev2 |
-| ev2 |
-| ev2 |
-| ev2 |
-| ev2 |
-| ev2 |
-| ev2 |
-| ev2 |
-| ev2 |
-| ev2 |
+| ev2 | Dinner/lunch | 6-10
+| ev3 | Interview | 11-15
+| ev4 | Dinner/lunch | 16-20
+| ev5 | Dinner/lunch | 21-25
+| ev6a | Food preparation | 1-5
+| ev6b | Dinner/lunch | 6-10
+| ev7 | Dinner/lunch | 11-15
+| ev8 | Interview | 16-20
+| ev9 | Class | 21-25
+| ev10 | Interview | 1-5
+| ev11 | Class |6-10
+| ev12 | Class | 11-15
+| ev13 | Class | 16-20
+| ev14 | Interview | 21-25
+| ev15 | Interview | 26-30
+| ev16 | Interview | 1-5
+| ev17a | Class | 6-10
+| ev17b | Class | 11-15
+| ev17c | Class | 16-20
+| ev17d | Class | 21-25
+| ev18a | Class | 26-30
+| ev18b | Class | 31-35
