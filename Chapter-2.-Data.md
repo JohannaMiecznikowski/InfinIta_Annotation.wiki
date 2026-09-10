@@ -1,6 +1,6 @@
 # 2.1. The TIGR corpus
 
-This annotation task is carried out on a sample of the TIGR crpus of spoken Italian, using video recordings and playscript style transcripts in txt format. Corpus descriptions can be found here:
+This annotation task is carried out on a sample of the TIGR corpus of spoken Italian, using video recordings and playscript style transcripts in txt format. Corpus descriptions can be found here:
 
 - https://sharetigr.usi.ch/en/st/corpus (in English)
 - https://sharetigr.usi.ch/it/path/st%3Acorpus (in Italian)
@@ -9,4 +9,7 @@ This annotation task is carried out on a sample of the TIGR crpus of spoken Ital
 
 # 2.2. Sampling
 
-The sample to be annotated was obtained by selecting 5 minutes of each of the 23 TIGR events, selecting 
+The sample to be annotated was obtained by selecting 5 minutes of each of the 23 TIGR events. 
+Event nb ¦ Genre ¦ Minutes
+-----------------------------
+ev1 ¦ Food preparation ¦ 1-5
