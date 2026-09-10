@@ -7,7 +7,7 @@ In order to answer the project’s central question, it was therefore necessary 
 
 # 1.2. Annotation goals
 
-The annotation described in this manual aims at describing the form and function of evidential resources in spoken Italian in a sample of utterances that represent typical contexts of evidential markers, namely assertions and conjectures, and is variegated as to a series of situational parameters (see section ).
+The annotation described in this manual aims at describing the form and function of evidential resources in spoken Italian in a sample of utterances that represent typical contexts of evidential markers, namely assertions and conjectures, and is variegated as to a series of situational parameters (see (Chapter 2)[https://github.com/JohannaMiecznikowski/InfinIta_Annotation/wiki/Chapter-2.-Data]).
 
 # 1.3. Annotation workflow
 
