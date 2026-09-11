@@ -1,6 +1,12 @@
 # 2.1. The TIGR corpus
 
-This annotation task is carried out on a sample of the TIGR corpus of spoken Italian, using video recordings and playscript style transcripts in txt format. Corpus descriptions can be found here:
+This annotation task is carried out on a sample of the TIGR corpus of spoken Italian, using video recordings and playscript style transcripts in txt format. 
+
+The corpus was built varying several event-related parameters, i.e. the more or less institutional character of the encounter, the number of participants, their social roles and the presence or absence of multi-activity. The variation of the first three parameters gives rise to diverse epistemic configurations and dynamics of stance-taking. Multi-activity, when present, enhances the probability of encountering certain types of information sources, especially sources involving direct perception in situ. 
+
+Guided by the aim of diversifying interaction types along these lines, the InfinIta team recorded five dinner and lunch table conversations, two interactions while preparing food, four tutoring sessions in architecture, six lessons - in theatre, music, restoration, general education and language teaching - and six interviews focused on the then topical issue of the Covid 19 pandemic. The length of the recorded events ranges from 25 to 115 minutes.
+
+Detailed corpus descriptions can be found here:
 
 - https://sharetigr.usi.ch/en/st/corpus (in English)
 - https://sharetigr.usi.ch/it/path/st%3Acorpus (in Italian)
