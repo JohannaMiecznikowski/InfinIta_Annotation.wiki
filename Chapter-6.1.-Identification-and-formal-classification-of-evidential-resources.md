@@ -46,4 +46,8 @@ Some grammatical morphemes, adverbs, discourse markers and constructions with im
 
 Some markers and constructions are unspecified when it comes to classical evidential distinctions regarding the basic structure of the frame and its ramifications, especially the difference between direct experience, hearsay and inference. If however they specify either the experiencer, time, or both, they will be annotated. Various constructions with personal verb forms must be ranged into this category, because the personal deixis morphemes of verbs usually give some information at least about the experiencer. The first person singular forms _penso_ and _credo_, for example, suggest that EXP is the speaker alone. They will therefore be annotated, even if they convey little or no information about the source type.
 
+### 6.1.3.2. Formal classification
+
+As specified in [Chapter 3.5.4.](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/wiki/Chapter-3.-Annotation-scheme#354-further-categorization-of-the-form-of-verbal-evidential-resources), besides reporting the verbal evidential resource in a free text field, annotators will classify the resource as belonging to one of four formal categories: complement taking predicate (_ctp_), grammatical affix (_morph_), adverb or discourse marker without syntactic government relations with the utterance part that expresses p (satellite = _sat_), modal verb (v_mod).
+
 ## 6.1.4. Multimodal resources
