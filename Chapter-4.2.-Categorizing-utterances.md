@@ -4,7 +4,7 @@
 
 The InfinIta annotation procedure considers only utterances that realize actions in which knowledge is at stake, i.e. participants take an epistemic stance. Knowledge is considered here as composed of propositional descriptions of states of affairs in the world that can be assessed as to their truth. Important actions in this domain are the following: interrogative actions by which participants seek to obtain knowledge, assertive actions by which participants share their own knowledge with others, replies by which participants acknowledge knowledge asserted by others. In these kinds of actions, since knowledge is at stake, procedures of knowledge acquisition become relevant. 
 
-Within this domain, the InfinIta annotation procedure focuses on assertive actions. Clearly interrogative actions (especially constituent questions) or replies that lack any assertive commitment by the speaker (e.g. a reply such as stand alone _ah_) are not annotated.
+Within this domain, the InfinIta annotation procedure focuses on assertive actions. Clearly interrogative actions (especially constituent questions) or replies that lack any assertive commitment by the speaker (e.g. a reply such as stand-alone _ah_) are not annotated.
 
 Assertive actions are actions in which a speaker presents (and can be held accountable for presenting) an explicit verbal content as a piece of knowledge, with at least a minimal degree of confidence about its being true. Assertive actions include a wide range of semantic types (including descriptions, narrative reports of experience, predictions, explanations, hypotheses, assessments, expressions of opinion, deontic utterances in a declarative form) and can occur in various sequential positions.
 
