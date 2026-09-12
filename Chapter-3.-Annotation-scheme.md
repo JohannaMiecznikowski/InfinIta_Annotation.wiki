@@ -61,7 +61,7 @@ _trigger_| _s_role_in_event_| The speaker is a participant in the state of affai
 
 ### 3.5.3. Further categorization of the form of multimodal evidential resources
 
-The form of multimodal evidential resources are described in a free text field. Moreover, the _form_ feature must be assigned one of two values, depending on whether or not a particularly obvious bodily movement is carried out by the speaker to signal a particular zone of the environment or carry out a conventional gesture.
+The form of multimodal evidential resources are described in a free text field. Moreover, the _form_ feature must be assigned one of two values, depending on whether or not a particularly obvious bodily movement - beyond gazing - is carried out by the speaker to signal a particular zone of the environment or carry out a conventional gesture.
 
 #### Table: Features to describe the form of multimodal evidential resources
 Name |Values |Description|
