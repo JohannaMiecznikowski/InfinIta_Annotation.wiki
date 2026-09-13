@@ -1,2 +1,6 @@
-This guide is still in the making. 
-It is being used to annotate evidential resources in a sample of the TIGR corpus of spoken Italian. 
+# Table of content
+
+Chapter 1. Introduction
+Chapter 2. Data
+Chapter 3. Identification of utterances
+Chapter 4. Propositional content
