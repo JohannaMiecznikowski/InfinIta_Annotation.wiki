@@ -1,5 +1,3 @@
-# 4.2. Categorizing utterances
-
 ## 4.2.1. Definition of assertive actions
 
 The InfinIta annotation procedure considers only utterances that realize actions in which knowledge is at stake, i.e. participants take an epistemic stance. Knowledge is considered here as composed of propositional descriptions of states of affairs in the world that can be assessed as to their truth. Important actions in this domain are the following: interrogative actions by which participants seek to obtain knowledge, assertive actions by which participants share their own knowledge with others, replies by which participants acknowledge knowledge asserted by others. In these kinds of actions, since knowledge is at stake, procedures of knowledge acquisition become relevant. 
