@@ -1,4 +1,4 @@
-# Chapter 5.1. Form of the propositional content p
+# 5.1. Form of the propositional content p
 
 ## 5.1.1. Overview
 
@@ -195,7 +195,7 @@ Annotation: <action.action-status=”utterance”/> <action.p=”le scatole con 
 ![”tua mamma ha ceduto”](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/Esempio_esatto-768x76.png)
 Annotation: <action.action-status=”utterance”/> <action.p=”tua mamma ha ceduto”/> <action.p-form=”resppart”/>
 
-# Chapter 5.2. Making p explicit
+# 5.2. Making p explicit
 
 The propositional content p of an assertive action can take different forms and annotators’ interpretations at this regard may diverge. Divergent interpretations may influence the annotation of information sources as well. It is important to make p explicit in order to detect sources of disagreement and develop intersubjectively valid procedures to identify p. Therefore, the procedure requires annotators to rewrite p in a dedicated field by formulating a declarative sentence with the following properties, which may require a transformation of the original utterance:
 
