@@ -1,9 +1,7 @@
-# 3. Annotation scheme
-
-## 3.1. Conceptual architecture
+# 3.1. Conceptual architecture
 #### Diagram: Conceptual architecture of the annotation scheme
 ![](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/scheme_overview.png)
-## 3.2. Scheme components
+# 3.2. Scheme components
 The conceptual architecture summarized in the [diagram](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/scheme_overview.png) above is implemented in Inception using the following components:
 - one single annotation layer ("action");
 - a set of string features, i.e. features that take strings of characters as their values;
@@ -13,7 +11,7 @@ The conceptual architecture summarized in the [diagram](https://github.com/Johan
   - via tagsets that can be used across features;
 - conditions of visualisation that influence the set of features visible to the annotator and the order in which tags appear in dropdown menus.
 
-## 3.3. Features to describe utterances
+# 3.3. Features to describe utterances
 
 Utterances of the assertive family are identified by selecting a stretch of transcript text in the "action" layer and by categorizing it either as an "utterance" or as an "utterance component". Chapter 4 of this guide explains how to delimit an utterance, how to decide if it is assertive, and how to distinguish between utterance and utterance component.
 
@@ -26,13 +24,13 @@ _Action status_ |yes |_Utterance_, _Utterance component_ |Binary tagset |
 
 The optional "proper unit" feature is part of a work-around to deal with two cases in which it is difficult to produce continuous, non stacked annotations (cf. chapter 1.4.). To minimize the risk of stacked annotations, sometimes only part of the utterance should be annotated directly in the text, whereas the entire utterance text is reported using the optional "proper unit" feature. More details are given in chapters 4.1. and 4.3.
 
-## 3.4. Feature to describe the propositional content
+# 3.4. Feature to describe the propositional content
 
 The propositional content of an annotated utterance is reformulated as an affirmative sentence in a free text field.
 
-## 3.5. Features to describe the form of evidential resources
+# 3.5. Features to describe the form of evidential resources
 
-### 3.5.1. Basic semiotic classification
+## 3.5.1. Basic semiotic classification
 
 We assume that participants can use one or more resources, or to indicate their sources of knowledge for a given propositional content p ("source packages" = _sp_, combining various formal and conceptual features). These resources can be of different semiotic types. The semiotic type is annotated using a predefined tagset.
 
@@ -49,7 +47,7 @@ _verbal_| The speaker signals a source type by using a  morpheme, lexical expres
 
 The annotation interface lists one possible implicit resource / _sp_, four possible verbal _sp_ and one possible multimodal _sp_. The presence or absence of each _sp_ must be annotated by choosing one of the two boolean values "yes" vs. "no". The "yes" choice makes further features appear.
 
-### 3.5.2. Further categorization of implicit evidential content
+## 3.5.2. Further categorization of implicit evidential content
 
 The list of possible evidential entailments and implicatures is long. The InfinIta annotation considers only two types based on particularly clear, and frequent, semantic _triggers_ in the utterance's propositional content: 
 
@@ -59,7 +57,7 @@ Name|Value|	Description|
 _trigger_|_non_factual_|  The state of affairs described by p is non factual (future, irrealis). It is impossible for the speaker to experience, or have experienced, that state of affairs directly, and hence non-factuality entails evidential indirectness (cf. 6.2.).
 _trigger_| _s_role_in_event_| The speaker is a participant in the state of affairs described by p (typically an agent, patient, beneficiary or experiencer). This can trigger various evidential directness implicatures (cf. 6.2.) |
 
-### 3.5.3. Further categorization of the form of multimodal evidential resources
+## 3.5.3. Further categorization of the form of multimodal evidential resources
 
 The form of multimodal evidential resources are described in a free text field. Moreover, the _form_ feature must be assigned one of two values, depending on whether or not a particularly obvious bodily movement - beyond gazing - is carried out by the speaker to signal a particular zone of the environment or carry out a conventional gesture.
 
@@ -70,7 +68,7 @@ _description_ | Free text| Describe the bodily resources  used by the speaker to
 _form_|_no_highlight_| A relevant object in the situational context is evidently in the speaker's perceptual field, but the speaker does not make specific evident movements to display his or her attention towards it
 _form_|_yes_highlight_| The speaker either makes a specific movement to signal his or her attention towards a relevant object in the situation (e.g. turning the head, pointing, walking towards the objet, showing it to H) or makes a conventional gesture to stage knowledge acquisition (e.g. air quotes or a thinking posture)
 
-### 3.5.4. Further categorization of the form of verbal evidential resources
+## 3.5.4. Further categorization of the form of verbal evidential resources
 
 Verbal evidential resources are reported in the _unit_ field and categorized morpho-syntactically attributing one of four values i the _form_ field.
 
@@ -83,7 +81,7 @@ _Form_| _morph_ | Grammatical affix, mainly the conditional form and the epistem
 _Form_| _sat_| Adverb or discourse marker without syntactic government relations with the utterance part that expresses p (_satellite_)
 _Form_| _v_mod_ | modal verb (_dovere_, _potere_)
 
-## 3.6. Features to describe the conceptual content of evidential resources
+# 3.6. Features to describe the conceptual content of evidential resources
 
 We assume that evidential resources instantiate evidential frames (Miecznikowski 2020, Battaglia & Miecznikowski in press). An evidential frame describes how the speaker has acquired the piece of knowledge p, detailing the type of process, aspectual properties, the possible extension of the experiencer to further people besides the speaker, and the temporal coordinates of the process. Evidential resources can be more or less specific. The annotation scheme therefore allows annotators to choose features at various levels of specificity. 
 
