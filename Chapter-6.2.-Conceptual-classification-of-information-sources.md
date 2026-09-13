@@ -1,4 +1,3 @@
-# 6.2. Conceptual classification of information sources
 ## 6.2.1. Introductory remarks
 An overview of all conceptual features is provided in the [diagram](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/Conceptual_features.png) included in [Section 3.6.](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/wiki/Chapter-3.-Annotation-scheme#36-features-to-describe-the-conceptual-content-of-evidential-resources).
 
