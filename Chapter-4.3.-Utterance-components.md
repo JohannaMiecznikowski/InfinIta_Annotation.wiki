@@ -1,5 +1,3 @@
-# 4.3. Utterance components
-
 ## 4.3.0. Terminological premise
 
 This section refers several times to *propositional complements*. This is a structure with the following properties:
