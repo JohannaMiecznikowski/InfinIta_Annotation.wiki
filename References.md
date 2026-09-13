@@ -14,6 +14,8 @@
 
 ##### Jacquin, Jérôme, Keck, Ana Claudia, Robin, Clotilde, & Roh, Sabrina. (2022). *Guide d’annotation du projet POSEPI (1.0)*. Zenodo. [https://doi.org/10.5281/zenodo.7266737](https://doi.org/10.5281/zenodo.7266737)
 
+##### Miecznikowski, Johanna, Bazzanella, Carla, & Gili Fivela, Barbara (2009). Words in context. Agreeing and disagreeing with _allora_. L'Analisi Linguistica E Letteraria, XVI, 2008(1), 205–218. 
+
 ##### Miecznikowski, Johanna (2016). "An experience that apparently differs a lot from mine". Evidentials in discourse: the case of gastronomic discussions. In S. Greco, & M. Danesi (Eds.), *Case studies in Discourse Analysis*. München: Lincom Europa, 270–298.
 
 ##### Miecznikowski, J., Battaglia, E., & Geddo, C. (2023). Costruzioni evidenziali intersoggettive basate su verbi riferiti al destinatario. Il caso di vedi/vede/vedete+che / Intersubjective evidential constructions based on verbs referring to the addressee. The case of vedi/vede/vedete+che. Studia Linguistica Romanica, Jahrgang (2023)(9), 88–118. [10.25364/19.2023.9.5](https://doi.org/10.25364/19.2023.9.5) 
