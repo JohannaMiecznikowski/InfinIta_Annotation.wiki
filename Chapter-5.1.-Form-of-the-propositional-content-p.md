@@ -1,4 +1,3 @@
-# 5.1. Form of the propositional content p
 ## 5.1.1. Overview
 
 We describe the syntactic form of the propositional content p using predefined categories ("tags"). These can be chosen from a dropdown menu of the p-form feature.
