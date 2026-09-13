@@ -1,4 +1,3 @@
-# 4.1. Delimiting utterances
 ## 4.1.1. Definition
 
 An utterance is the verbal component of a social action of a certain kind: an action that co-participants can react to by performing similar actions, thus giving rise to adjacency pairs (minimal sequences) and longer sequences. In the resultative sense of the word (It. *enunciato*), an utterance is a segment of discourse that can be remembered, cited, transcribed and analyzed.
