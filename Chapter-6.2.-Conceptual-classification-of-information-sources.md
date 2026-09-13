@@ -72,7 +72,9 @@ External stimuli perceived by the senses. Sensorial perception may be marked gen
 
 ### 6.2.3.5. Discourse reception
 
-This feature allows to describe indirect processes of knowledge acquisition with a hearsay basic structure or an inferential basic structure within which at least one premise has a hearsay source. _Discourse reception_ can be annotated  ("disc") or can be specified as to the modality of receiving a discourse ("disc_hear" vs. "disc_read").
+The _Discourse reception_ feature can be annotated generically ("disc") or can be specified as to the modality of receiving a discourse ("disc_hear" vs. "disc_read").
+
+This feature allows to describe indirect processes of knowledge acquisition with a hearsay basic structure or an inferential basic structure within which at least one premise has a hearsay source. The "disc" value should be chosen routinely in the case of inferential connectives (e.g. _quindi_ or _dunque_) because these, as connectives, presuppose the availability of at least one premise in the preceding discourse.
 
 ### 6.2.3.6. Unspecified
 
