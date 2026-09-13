@@ -74,14 +74,12 @@ External stimuli perceived by the senses. Sensorial perception may be marked gen
 
 This feature allows to describe indirect processes of knowledge acquisition with a hearsay basic structure or an inferential basic structure within which at least one premise has a hearsay source. It can be annotated generically ("disc") or be specified as to the modality of receiving a discourse ("disc_hear" vs. "disc_read").
 
-The "disc" value should be chosen routinely in the case of inferential connectives (inferential uses of _quindi_, _dunque_, _allora_) because these, as connectives, presuppose the availability of at least one explicit premise in the preceding discourse.
-
 ### 6.2.3.6. Unspecified
 
 _Experiential details_ will be "unspecified" in the following cases:
 - The basic structure of the process of knowledge acquisition is unspecified.
 - The basic structure is "focus on resulting state".
-- The basic structure is inference and the evidential resource does not specify how the premises of the reasoning have been acquired. 
+- The basic structure is inference and the evidential resource does not specify how the speaker has acquired the premises of the reasoning. N.B. This applies also to many inferential connectives (e.g. _quindi_, _dunque_) and connective constructions ( e.g. _vuol dire che_). As connectives, they presuppose that at least one premise is made explicit in preceding discourse, but are indifferent as to that discourse's source. A disputable case is inferential _allora_, which has a strong preference for contexts in which the premise is contained in the interlocutor's discourse ('A: q - B: p allora / allora p', see 
 - The basic structure is "direct", but it is unclear how exactly the speaker is involved in the state of affairs described by p. 
 
 The latter solution may be chosen for example in the case of directness implicatures regarding non dynamic states of affairs (states) in which the speaker is a central participant, for instance in the following utterances:
@@ -116,7 +114,7 @@ As described in Miecznikowski, Battaglia & Geddo (2023), 2nd person deixis, more
 
 This feature is used to register the fact that some evidential resources clearly situate the experience of knowledge acquisition either in the past (value: _past_) or in the context of the current interaction (value: _situ_), with possible further details as to the iteration of the experience (_past_single_ vs. _past_rep_) or even spatial and temporal coordinates (_past_single_coord_, _past_rep_coord_, _situ_coord_). A value should be chosen only if the resource is incompatible with the opposite value. 
 
-Typical examples of resources that obligatorily require the experience of knowledge acquisition to take place _in situ_ are the change-of-state token _ah_ or forms of perception verbs such as _vedi_ or _guarda_ used as intersubjective evidential resources, as mentioned in the previous section. Another set of _in situ_ markers are inferential uses of _quindi_, _allora_ and _dunque_. The three connectives have temporal, causal and inferential readings. When used inferentially, they specifically indicate inferences made (by S + possibly H or others) in the moment of speaking, based on premises in the preceding co-text (see [6.2.3.5.](Chapter-6.2.-Conceptual-classification-of-information-sources#6235-discourse-reception) above). Inferential _quindi_, _allora_ and _dunque_ should therefore be annotated _situ_.
+Typical examples of resources that obligatorily require the experience of knowledge acquisition to take place _in situ_ are the change-of-state token _ah_, forms of perception verbs such as _vedi_ or _guarda_ used as intersubjective evidential resources, as mentioned in the previous section, or inferential constructions with verbs in the present tense such as _vuol dire che_, _significa che_. Another set of _in situ_ markers are inferential uses of _quindi_, _allora_ and _dunque_. The three connectives have temporal, causal and inferential readings. When used inferentially, they specifically indicate inferences made (by S + possibly H or others) in the moment of speaking, based on premises in the preceding co-text (see [6.2.3.5.](Chapter-6.2.-Conceptual-classification-of-information-sources#6235-discourse-reception) above). Inferential _quindi_, _allora_ and _dunque_ should therefore be annotated _situ_.
 
 Knowledge acquisition in the past, on the other hand, can be signaled by evidentially used verb forms in a past tense, e.g. a _passato prossimo_ form ('ha/hanno detto che p', 'ho avuto l'impressione che p', 'abbiamo visto che p'). 
 
