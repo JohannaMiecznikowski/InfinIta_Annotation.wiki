@@ -1,4 +1,3 @@
-# 6.1. Identification and formal classification of evidential resources
 ## 6.1.1. Introduction
 
 A resource (annotated as a _source package_ = _sp_, see [Section 3.5.](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/wiki/Chapter-3.-Annotation-scheme#35-features-to-describe-the-form-of-evidential-resources)) can be considered evidential if the following conditions hold:
