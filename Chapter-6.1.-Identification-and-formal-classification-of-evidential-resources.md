@@ -32,7 +32,7 @@ The distinction between specific future reference and generalizing reference is 
 
 ### 6.1.2.2. Directness implicature
 
-States of affairs in which the speaker says to be participating, or to have participated, tend to trigger the inference that the speaker has experienced the state of affairs directly. Consider this example:
+States of affairs in which the speaker says to be participating, or to have participated as an agent, tend to trigger the inference that the speaker has experienced the state of affairs directly. Consider this example:
 
 ###### Example "ho studiato:in particolare::- il teDESco, (-) il francese, l'inglese," (TIGR ev-10)
 !["tedesco francese inglese"](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/ev10_00_00_51_627_studiato_tedesco_francese.png)
@@ -40,6 +40,10 @@ States of affairs in which the speaker says to be participating, or to have part
 The interviewee attributes himself an agent role in the event described by p. The hearer, and analyst, can infer that he knows that he studied the three languages because he has directly witnessed his own studying. This inference could be canceled, for example if it turned out that the interviewee studied these languages in such early childhood that he cannot remember, or in cases of amnesia. In that case, the speaker's sources could be indirect: what other people told him ('così mi dicono') or his own reasoning (e.g. 'parlo bene il tedesco, per cui lo devo aver studiato'). The most probable source is direct experience, however, and this implicature can be assumed to hold as long as it is not explicitly blocked by contextual information.
 
 More details about the kind of direct experience can be annotated using the corresponding conceptual features, as explained in [chapter 6.2](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/wiki/Chapter-6.2.-Conceptual-classification-of-information-sources).
+
+The InfinIta annotation only registers the most typical cases of directness implicatures, which are those in which the speaker has participated (or is currently participating) as an agent. 
+
+!["due_problemi_abbiamo_risolto"](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/ev17b_00_11_10_520_due_problemi_abbiamo_risolto.png)
 
 ## 6.1.3. Verbal resources
 
