@@ -41,10 +41,6 @@ The interviewee attributes himself an agent role in the event described by p. Th
 
 More details about the kind of direct experience can be annotated using the corresponding conceptual features, as explained in [chapter 6.2](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/wiki/Chapter-6.2.-Conceptual-classification-of-information-sources).
 
-The InfinIta annotation only registers the most typical cases of directness implicatures, which are those in which the speaker has participated (or is currently participating) as an agent. 
-
-!["due_problemi_abbiamo_risolto"](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/ev17b_00_11_10_520_due_problemi_abbiamo_risolto.png)
-
 ## 6.1.3. Verbal resources
 
 ### 6.1.3.1. Distinguishing epistemic modality and evidentiality
