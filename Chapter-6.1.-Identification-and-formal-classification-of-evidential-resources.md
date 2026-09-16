@@ -32,7 +32,7 @@ The distinction between specific future reference and generalizing reference is 
 
 ### 6.1.2.2. Directness implicature
 
-States of affairs in which the speaker says to be participating, or to have participated, especially when occupying an agent role, tend to trigger the inference that the speaker has experienced the state of affairs directly. Consider this example:
+States of affairs in which the speaker says to be participating (presently), or to have participated (in the past), tend to trigger the inference that the speaker has experienced the state of affairs directly. TConsider this example:
 
 ###### Example "ho studiato:in particolare::- il teDESco, (-) il francese, l'inglese," (TIGR ev-10)
 !["tedesco francese inglese"](https://github.com/JohannaMiecznikowski/InfinIta_Annotation/blob/main/Wiki%20images/ev10_00_00_51_627_studiato_tedesco_francese.png)
